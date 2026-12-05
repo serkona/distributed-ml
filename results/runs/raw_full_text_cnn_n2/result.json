@@ -1,0 +1,100 @@
+{
+  "model": "text_cnn",
+  "mode": "inference_raw",
+  "world_size": 2,
+  "rank": 0,
+  "global_batch": 256,
+  "local_batch": 128,
+  "dataset_id": "26435fb57f2e88b27334528508649ddb5ffb46b97319381a26a5e69724fda7ef",
+  "config": {
+    "stage": "full",
+    "train_size": 3499390,
+    "validation_size": 20000,
+    "seed": 42,
+    "max_length": 256,
+    "vocab_size": 20000,
+    "linear_features": 60000,
+    "global_batch": 256,
+    "epochs": 3,
+    "threads_per_node": 8,
+    "models": {
+      "linear": {
+        "learning_rate": 0.03
+      },
+      "mean_mlp": {
+        "learning_rate": 0.003,
+        "embedding_dim": 64,
+        "hidden_dim": 64
+      },
+      "text_cnn": {
+        "learning_rate": 0.001,
+        "embedding_dim": 64,
+        "channels": 32,
+        "kernel_sizes": [
+          3,
+          4,
+          5
+        ]
+      }
+    }
+  },
+  "checkpoint_sha256": "409d2d6b301117d2718724fc73116281dadb171089de7c34b12b24a136c9f917",
+  "examples": 400000,
+  "timings": [
+    {
+      "seconds": 31.222129727999345,
+      "examples_per_second": 12811.425853544144,
+      "local_components": {
+        "tokenize_seconds": 6.607697122981335,
+        "feature_seconds": 3.798943745008728,
+        "model_seconds": 18.851310841995655
+      }
+    },
+    {
+      "seconds": 29.538964637999015,
+      "examples_per_second": 13541.436028717091,
+      "local_components": {
+        "tokenize_seconds": 6.632080842025971,
+        "feature_seconds": 3.914141930968981,
+        "model_seconds": 17.04130602004625
+      }
+    },
+    {
+      "seconds": 29.518171125000663,
+      "examples_per_second": 13550.97503521201,
+      "local_components": {
+        "tokenize_seconds": 6.5898226590470586,
+        "feature_seconds": 3.9119034280047345,
+        "model_seconds": 17.072783661937137
+      }
+    }
+  ],
+  "median_seconds": 29.538964637999015,
+  "startup_seconds": 0.7795397929985484,
+  "test": {
+    "accuracy": 0.9449675,
+    "f1": 0.944936802267264,
+    "macro_f1": 0.9449674828955497,
+    "log_loss": 0.14915000491271968,
+    "roc_auc": 0.9858612814125001,
+    "confusion_matrix": [
+      [
+        189105,
+        10895
+      ],
+      [
+        11118,
+        188882
+      ]
+    ]
+  },
+  "max_difference_from_prepared_input": 0.0,
+  "output_write_seconds": 0.0012497530005930457,
+  "process_seconds": 91.50511473299957,
+  "resources": {
+    "peak_rss_bytes": 440680448,
+    "cpu_seconds": 672.62,
+    "host_network_sent_bytes": 4881890,
+    "host_network_received_bytes": 4886642
+  }
+}

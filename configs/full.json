@@ -1,0 +1,32 @@
+{
+  "stage": "full",
+  "train_size": 3499390,
+  "validation_size": 20000,
+  "seed": 42,
+  "max_length": 256,
+  "vocab_size": 20000,
+  "linear_features": 60000,
+  "global_batch": 256,
+  "epochs": 3,
+  "threads_per_node": 8,
+  "models": {
+    "linear": {
+      "learning_rate": 0.03
+    },
+    "mean_mlp": {
+      "learning_rate": 0.003,
+      "embedding_dim": 64,
+      "hidden_dim": 64
+    },
+    "text_cnn": {
+      "learning_rate": 0.001,
+      "embedding_dim": 64,
+      "channels": 32,
+      "kernel_sizes": [
+        3,
+        4,
+        5
+      ]
+    }
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "model": "text_cnn",
+  "mode": "inference",
+  "world_size": 2,
+  "rank": 0,
+  "global_batch": 256,
+  "local_batch": 128,
+  "threads_per_node": 8,
+  "config": {
+    "stage": "full",
+    "train_size": 3499390,
+    "validation_size": 20000,
+    "seed": 42,
+    "max_length": 256,
+    "vocab_size": 20000,
+    "linear_features": 60000,
+    "global_batch": 256,
+    "epochs": 3,
+    "threads_per_node": 8,
+    "models": {
+      "linear": {
+        "learning_rate": 0.03
+      },
+      "mean_mlp": {
+        "learning_rate": 0.003,
+        "embedding_dim": 64,
+        "hidden_dim": 64
+      },
+      "text_cnn": {
+        "learning_rate": 0.001,
+        "embedding_dim": 64,
+        "channels": 32,
+        "kernel_sizes": [
+          3,
+          4,
+          5
+        ]
+      }
+    }
+  },
+  "dataset_id": "26435fb57f2e88b27334528508649ddb5ffb46b97319381a26a5e69724fda7ef",
+  "torch_version": "2.15.0+cpu",
+  "python_version": "3.12.3",
+  "hostname": "ml-worker-1",
+  "parameters": 1304769,
+  "started_at_utc": "2026-10-31T17:21:21.918953+00:00",
+  "source_sha256": {
+    "predict_raw.py": "83dae4277d8b75abb87c015fae287ed6727505ab6ed823c8df5fc0d980decae9",
+    "run.py": "aa6d214a895c5d886957b524464a6bb48e22148c6cd5f8f06a1d05b0db55a09d",
+    "models.py": "8cf6d7232ff18429f6c84973070594b5642db7ddafada256d344c8b1e268154a",
+    "compare_predictions.py": "fbfdb700ee6d58158b00f188f2cd7cca4a3418cd84dcb6a78d6d94da294cf5c1",
+    "._models.py": "7455fd06bcd5628da629776d784564ca1c0e81b4b8f27e2193ad09965aefe90d",
+    "prepare.py": "7f4194b08ad59cc013181cf2e1b467fc99c33526451df15c923df7fe89dd92d9",
+    "predict.py": "a771e2000487ae27e9f8172c907d59beb69e9ee9b506155d83c16fa9c3551207",
+    "explain.py": "fb9889661e678b1ef9676f046d233515536aae2819dcb6c6e1f82fc9ae37c51b",
+    "._run.py": "7455fd06bcd5628da629776d784564ca1c0e81b4b8f27e2193ad09965aefe90d",
+    "._prepare.py": "7455fd06bcd5628da629776d784564ca1c0e81b4b8f27e2193ad09965aefe90d",
+    "plot_results.py": "49aca5f715f02fad92a12edf2c21dd218f460e8dcc4a4f0a38c4c0ba198feb7d",
+    "prepare_full.py": "868d20981c26cd6cd85836f1d789d3670858fa10cae230ac280ef6de444050f3"
+  },
+  "checkpoint_sha256": "409d2d6b301117d2718724fc73116281dadb171089de7c34b12b24a136c9f917",
+  "startup_seconds": 0.9245981869989919,
+  "timings": [
+    {
+      "seconds": 17.07705392099888,
+      "local_compute_seconds": 17.067214119999335,
+      "examples_per_second": 23423.2439535802
+    },
+    {
+      "seconds": 16.371626453001227,
+      "local_compute_seconds": 16.361040857000262,
+      "examples_per_second": 24432.514457149275
+    },
+    {
+      "seconds": 16.580742640000608,
+      "local_compute_seconds": 16.572531216999778,
+      "examples_per_second": 24124.37178989863
+    }
+  ],
+  "median_seconds": 16.580742640000608,
+  "test": {
+    "accuracy": 0.9449675,
+    "f1": 0.944936802267264,
+    "macro_f1": 0.9449674828955497,
+    "log_loss": 0.14915000491271968,
+    "roc_auc": 0.9858612814125001,
+    "confusion_matrix": [
+      [
+        189105,
+        10895
+      ],
+      [
+        11118,
+        188882
+      ]
+    ]
+  },
+  "examples": 400000,
+  "output_write_seconds": 0.0013039280001976294,
+  "process_seconds": 51.39757668999846,
+  "resources": {
+    "peak_rss_bytes": 844845056,
+    "cpu_seconds": 399.88000000000005,
+    "host_network_sent_bytes": 4855078,
+    "host_network_received_bytes": 4862476
+  }
+}

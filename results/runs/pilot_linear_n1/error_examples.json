@@ -1,0 +1,978 @@
+[
+  {
+    "test_index": 177436,
+    "source_id": 177436,
+    "group": "correct_negative",
+    "true_label": 0,
+    "predicted_label": 0,
+    "positive_probability": 0.04330994933843613,
+    "excerpt": "Cheap: Cheap. Won't hold a charge for long and can't run off the cord alone. Attachments always popping off when",
+    "original_tokens": 25,
+    "method": "exact TF-IDF feature contribution to the positive-class logit",
+    "contributions": [
+      {
+        "feature": "cheap",
+        "logit_contribution": -0.7100970149040222
+      },
+      {
+        "feature": "cheap cheap",
+        "logit_contribution": -0.4995538890361786
+      },
+      {
+        "feature": "off",
+        "logit_contribution": -0.41518011689186096
+      },
+      {
+        "feature": "you don't",
+        "logit_contribution": 0.38899391889572144
+      },
+      {
+        "feature": "won't hold",
+        "logit_contribution": -0.35335126519203186
+      },
+      {
+        "feature": "don't",
+        "logit_contribution": -0.3284970819950104
+      },
+      {
+        "feature": "popping",
+        "logit_contribution": -0.3062455952167511
+      },
+      {
+        "feature": "won't",
+        "logit_contribution": -0.2992155849933624
+      },
+      {
+        "feature": "always",
+        "logit_contribution": 0.2944921553134918
+      },
+      {
+        "feature": "a charge",
+        "logit_contribution": -0.2883574068546295
+      },
+      {
+        "feature": "off when",
+        "logit_contribution": -0.27620792388916016
+      },
+      {
+        "feature": "long and",
+        "logit_contribution": -0.25436773896217346
+      }
+    ]
+  },
+  {
+    "test_index": 36581,
+    "source_id": 36581,
+    "group": "correct_negative",
+    "true_label": 0,
+    "predicted_label": 0,
+    "positive_probability": 0.029553743079304695,
+    "excerpt": "Across Five Bedtimes: The Stupidest, most slow book I've ever read. I had to for 8th grade, but I don't",
+    "original_tokens": 89,
+    "method": "exact TF-IDF feature contribution to the positive-class logit",
+    "contributions": [
+      {
+        "feature": "awful",
+        "logit_contribution": -0.9311249852180481
+      },
+      {
+        "feature": "awful book",
+        "logit_contribution": -0.5100703239440918
+      },
+      {
+        "feature": "stupid",
+        "logit_contribution": -0.4345349371433258
+      },
+      {
+        "feature": "don't",
+        "logit_contribution": -0.39531269669532776
+      },
+      {
+        "feature": "this awful",
+        "logit_contribution": -0.3920454978942871
+      },
+      {
+        "feature": "please",
+        "logit_contribution": -0.3305269777774811
+      },
+      {
+        "feature": "book !",
+        "logit_contribution": 0.3304794430732727
+      },
+      {
+        "feature": "!",
+        "logit_contribution": 0.30471187829971313
+      },
+      {
+        "feature": "hates",
+        "logit_contribution": -0.2579541802406311
+      },
+      {
+        "feature": "! !",
+        "logit_contribution": -0.22731393575668335
+      },
+      {
+        "feature": "! please",
+        "logit_contribution": -0.20781713724136353
+      },
+      {
+        "feature": "everyone",
+        "logit_contribution": 0.20631490647792816
+      }
+    ]
+  },
+  {
+    "test_index": 263033,
+    "source_id": 263033,
+    "group": "correct_negative",
+    "true_label": 0,
+    "predicted_label": 0,
+    "positive_probability": 0.04953957349061966,
+    "excerpt": "Nice color maps.... crappy information: Not worth your money, unless you are forced to use it for class, in which",
+    "original_tokens": 78,
+    "method": "exact TF-IDF feature contribution to the positive-class logit",
+    "contributions": [
+      {
+        "feature": "not worth",
+        "logit_contribution": -0.7878438234329224
+      },
+      {
+        "feature": "your money",
+        "logit_contribution": -0.3986957371234894
+      },
+      {
+        "feature": "crappy",
+        "logit_contribution": -0.3884545862674713
+      },
+      {
+        "feature": "unless",
+        "logit_contribution": -0.3374645411968231
+      },
+      {
+        "feature": "unless you",
+        "logit_contribution": -0.298150897026062
+      },
+      {
+        "feature": "high quality",
+        "logit_contribution": 0.2864251732826233
+      },
+      {
+        "feature": "may need",
+        "logit_contribution": 0.2760474383831024
+      },
+      {
+        "feature": "nice",
+        "logit_contribution": 0.26982998847961426
+      },
+      {
+        "feature": "money unless",
+        "logit_contribution": -0.23398953676223755
+      },
+      {
+        "feature": "money",
+        "logit_contribution": -0.22855864465236664
+      },
+      {
+        "feature": "basically",
+        "logit_contribution": -0.22382253408432007
+      },
+      {
+        "feature": "forced",
+        "logit_contribution": -0.22319473326206207
+      }
+    ]
+  },
+  {
+    "test_index": 310329,
+    "source_id": 310329,
+    "group": "correct_negative",
+    "true_label": 0,
+    "predicted_label": 0,
+    "positive_probability": 0.005324088037014008,
+    "excerpt": "needs work...: The content is just OK, and the dragging and dropping in some activities was not working. Also, the",
+    "original_tokens": 47,
+    "method": "exact TF-IDF feature contribution to the positive-class logit",
+    "contributions": [
+      {
+        "feature": "not very",
+        "logit_contribution": -0.9331125617027283
+      },
+      {
+        "feature": "expected more",
+        "logit_contribution": -0.5183849334716797
+      },
+      {
+        "feature": "not",
+        "logit_contribution": -0.5106956362724304
+      },
+      {
+        "feature": "return it",
+        "logit_contribution": -0.5005437731742859
+      },
+      {
+        "feature": "just ok",
+        "logit_contribution": -0.4704245924949646
+      },
+      {
+        "feature": "return",
+        "logit_contribution": -0.41232168674468994
+      },
+      {
+        "feature": "very clear",
+        "logit_contribution": 0.3631921708583832
+      },
+      {
+        "feature": "ok",
+        "logit_contribution": -0.34089598059654236
+      },
+      {
+        "feature": "activities",
+        "logit_contribution": 0.3145093321800232
+      },
+      {
+        "feature": "was not",
+        "logit_contribution": -0.30975252389907837
+      },
+      {
+        "feature": "not working",
+        "logit_contribution": -0.2985491156578064
+      },
+      {
+        "feature": "is just",
+        "logit_contribution": -0.25163576006889343
+      }
+    ]
+  },
+  {
+    "test_index": 278448,
+    "source_id": 278448,
+    "group": "correct_positive",
+    "true_label": 1,
+    "predicted_label": 1,
+    "positive_probability": 0.930397093296051,
+    "excerpt": "2 Oscars (best supporting actor and actress) still doesnt tell how good this movie really is: I had been attracted",
+    "original_tokens": 154,
+    "method": "exact TF-IDF feature contribution to the positive-class logit",
+    "contributions": [
+      {
+        "feature": "highly recommended",
+        "logit_contribution": 0.36014166474342346
+      },
+      {
+        "feature": "superb",
+        "logit_contribution": 0.357211172580719
+      },
+      {
+        "feature": "better than",
+        "logit_contribution": 0.3318120241165161
+      },
+      {
+        "feature": "best",
+        "logit_contribution": 0.24059686064720154
+      },
+      {
+        "feature": "highly",
+        "logit_contribution": 0.23788878321647644
+      },
+      {
+        "feature": "doesnt",
+        "logit_contribution": -0.22681166231632233
+      },
+      {
+        "feature": "average",
+        "logit_contribution": -0.219578817486763
+      },
+      {
+        "feature": "so well",
+        "logit_contribution": 0.20527182519435883
+      },
+      {
+        "feature": "recommended",
+        "logit_contribution": 0.19792702794075012
+      },
+      {
+        "feature": "realistic and",
+        "logit_contribution": 0.19412779808044434
+      },
+      {
+        "feature": "realistic",
+        "logit_contribution": 0.1886853575706482
+      },
+      {
+        "feature": "a far",
+        "logit_contribution": -0.17492042481899261
+      }
+    ]
+  },
+  {
+    "test_index": 79116,
+    "source_id": 79116,
+    "group": "correct_positive",
+    "true_label": 1,
+    "predicted_label": 1,
+    "positive_probability": 0.9803662896156311,
+    "excerpt": "LOVE it!: Like MOST of you who are reading this review, I was skeptics and cautious when purchasing this product!",
+    "original_tokens": 158,
+    "method": "exact TF-IDF feature contribution to the positive-class logit",
+    "contributions": [
+      {
+        "feature": "amazing",
+        "logit_contribution": 0.3589978516101837
+      },
+      {
+        "feature": "love it",
+        "logit_contribution": 0.3334118723869324
+      },
+      {
+        "feature": "would buy",
+        "logit_contribution": 0.2533254623413086
+      },
+      {
+        "feature": "!",
+        "logit_contribution": 0.22087495028972626
+      },
+      {
+        "feature": "no",
+        "logit_contribution": -0.20837581157684326
+      },
+      {
+        "feature": "evenly",
+        "logit_contribution": 0.2052464336156845
+      },
+      {
+        "feature": "nice",
+        "logit_contribution": 0.19077864289283752
+      },
+      {
+        "feature": "wow i",
+        "logit_contribution": 0.17044813930988312
+      },
+      {
+        "feature": "! i",
+        "logit_contribution": 0.16017790138721466
+      },
+      {
+        "feature": "heart",
+        "logit_contribution": 0.15975141525268555
+      },
+      {
+        "feature": "love",
+        "logit_contribution": 0.15844763815402985
+      },
+      {
+        "feature": "product !",
+        "logit_contribution": 0.15819889307022095
+      }
+    ]
+  },
+  {
+    "test_index": 36965,
+    "source_id": 36965,
+    "group": "correct_positive",
+    "true_label": 1,
+    "predicted_label": 1,
+    "positive_probability": 0.9783541560173035,
+    "excerpt": "Great Product: This has been a time saver! The application is easy and bring out the shine that makes my",
+    "original_tokens": 68,
+    "method": "exact TF-IDF feature contribution to the positive-class logit",
+    "contributions": [
+      {
+        "feature": "great product",
+        "logit_contribution": 0.6524717807769775
+      },
+      {
+        "feature": "saver",
+        "logit_contribution": 0.4777284562587738
+      },
+      {
+        "feature": "saver !",
+        "logit_contribution": 0.419365257024765
+      },
+      {
+        "feature": "easy",
+        "logit_contribution": 0.3385097086429596
+      },
+      {
+        "feature": "time saver",
+        "logit_contribution": 0.3339710533618927
+      },
+      {
+        "feature": "great",
+        "logit_contribution": 0.33346089720726013
+      },
+      {
+        "feature": "easy and",
+        "logit_contribution": 0.3122158944606781
+      },
+      {
+        "feature": "is easy",
+        "logit_contribution": 0.26893162727355957
+      },
+      {
+        "feature": "hard to",
+        "logit_contribution": -0.26074647903442383
+      },
+      {
+        "feature": "appreciate",
+        "logit_contribution": 0.24080979824066162
+      },
+      {
+        "feature": "been a",
+        "logit_contribution": -0.23735179007053375
+      },
+      {
+        "feature": "washed",
+        "logit_contribution": -0.23160265386104584
+      }
+    ]
+  },
+  {
+    "test_index": 209648,
+    "source_id": 209648,
+    "group": "correct_positive",
+    "true_label": 1,
+    "predicted_label": 1,
+    "positive_probability": 0.9959197044372559,
+    "excerpt": "Well worth the cost.: This cool mist humidifier is extremely quiet and the construction quality seems very good.Plenty of output",
+    "original_tokens": 53,
+    "method": "exact TF-IDF feature contribution to the positive-class logit",
+    "contributions": [
+      {
+        "feature": "well worth",
+        "logit_contribution": 0.8455358743667603
+      },
+      {
+        "feature": "very good",
+        "logit_contribution": 0.5048757791519165
+      },
+      {
+        "feature": "adjustable",
+        "logit_contribution": 0.42479681968688965
+      },
+      {
+        "feature": "easy to",
+        "logit_contribution": 0.41654258966445923
+      },
+      {
+        "feature": "easy",
+        "logit_contribution": 0.3957369923591614
+      },
+      {
+        "feature": "it deserves",
+        "logit_contribution": 0.34353670477867126
+      },
+      {
+        "feature": "plenty",
+        "logit_contribution": 0.3277510702610016
+      },
+      {
+        "feature": "good",
+        "logit_contribution": 0.28773799538612366
+      },
+      {
+        "feature": "quiet",
+        "logit_contribution": 0.28475841879844666
+      },
+      {
+        "feature": "cool",
+        "logit_contribution": 0.2813677489757538
+      },
+      {
+        "feature": "bedroom and",
+        "logit_contribution": 0.2720344662666321
+      },
+      {
+        "feature": "the years",
+        "logit_contribution": 0.240773543715477
+      }
+    ]
+  },
+  {
+    "test_index": 281870,
+    "source_id": 281870,
+    "group": "false_positive",
+    "true_label": 0,
+    "predicted_label": 1,
+    "positive_probability": 0.7575370669364929,
+    "excerpt": "There's a much better alternative: The other three reviewers loved this recording, but my own personal response was surprisingly negative",
+    "original_tokens": 115,
+    "method": "exact TF-IDF feature contribution to the positive-class logit",
+    "contributions": [
+      {
+        "feature": "great",
+        "logit_contribution": 0.4782804846763611
+      },
+      {
+        "feature": "love this",
+        "logit_contribution": 0.4162784218788147
+      },
+      {
+        "feature": "loved this",
+        "logit_contribution": 0.3723921477794647
+      },
+      {
+        "feature": "didn't",
+        "logit_contribution": -0.36014270782470703
+      },
+      {
+        "feature": "wonderful",
+        "logit_contribution": 0.35992109775543213
+      },
+      {
+        "feature": "didn't like",
+        "logit_contribution": -0.3522401750087738
+      },
+      {
+        "feature": "cannot recommend",
+        "logit_contribution": -0.34337174892425537
+      },
+      {
+        "feature": "highly",
+        "logit_contribution": 0.30622556805610657
+      },
+      {
+        "feature": "surprisingly",
+        "logit_contribution": 0.2981995642185211
+      },
+      {
+        "feature": "is not",
+        "logit_contribution": -0.24418558180332184
+      },
+      {
+        "feature": "a great",
+        "logit_contribution": 0.24220117926597595
+      },
+      {
+        "feature": "response to",
+        "logit_contribution": 0.23966188728809357
+      }
+    ]
+  },
+  {
+    "test_index": 198139,
+    "source_id": 198139,
+    "group": "false_positive",
+    "true_label": 0,
+    "predicted_label": 1,
+    "positive_probability": 0.5168412327766418,
+    "excerpt": "Not the whole story: While this is an interesting and enlightening book on the subject it tends to be one",
+    "original_tokens": 70,
+    "method": "exact TF-IDF feature contribution to the positive-class logit",
+    "contributions": [
+      {
+        "feature": "one sided",
+        "logit_contribution": -0.5149800777435303
+      },
+      {
+        "feature": "while this",
+        "logit_contribution": -0.4246204197406769
+      },
+      {
+        "feature": "enlightening",
+        "logit_contribution": 0.3989669680595398
+      },
+      {
+        "feature": "best",
+        "logit_contribution": 0.3733738958835602
+      },
+      {
+        "feature": "not the",
+        "logit_contribution": -0.3363608121871948
+      },
+      {
+        "feature": "interesting and",
+        "logit_contribution": 0.2793552577495575
+      },
+      {
+        "feature": "provides",
+        "logit_contribution": 0.27078425884246826
+      },
+      {
+        "feature": "and enlightening",
+        "logit_contribution": 0.2608553171157837
+      },
+      {
+        "feature": "to all",
+        "logit_contribution": 0.2524183392524719
+      },
+      {
+        "feature": "a better",
+        "logit_contribution": -0.24535654485225677
+      },
+      {
+        "feature": "not",
+        "logit_contribution": -0.2431473433971405
+      },
+      {
+        "feature": "by dr",
+        "logit_contribution": -0.2171434611082077
+      }
+    ]
+  },
+  {
+    "test_index": 310837,
+    "source_id": 310837,
+    "group": "false_positive",
+    "true_label": 0,
+    "predicted_label": 1,
+    "positive_probability": 0.9446170926094055,
+    "excerpt": "Fantastic reading!: I'm in the process of finishing the last book in the series \"As Sure As The Dawn\" and",
+    "original_tokens": 143,
+    "method": "exact TF-IDF feature contribution to the positive-class logit",
+    "contributions": [
+      {
+        "feature": "worst",
+        "logit_contribution": -0.4665924906730652
+      },
+      {
+        "feature": "the worst",
+        "logit_contribution": -0.43331387639045715
+      },
+      {
+        "feature": "disappointed",
+        "logit_contribution": -0.35478708148002625
+      },
+      {
+        "feature": "fantastic",
+        "logit_contribution": 0.33254384994506836
+      },
+      {
+        "feature": "your typical",
+        "logit_contribution": 0.26117828488349915
+      },
+      {
+        "feature": "same time",
+        "logit_contribution": 0.2552863657474518
+      },
+      {
+        "feature": "inappropriate",
+        "logit_contribution": -0.24581190943717957
+      },
+      {
+        "feature": "well written",
+        "logit_contribution": 0.23925575613975525
+      },
+      {
+        "feature": "loves",
+        "logit_contribution": 0.23299762606620789
+      },
+      {
+        "feature": "bravo",
+        "logit_contribution": 0.21839821338653564
+      },
+      {
+        "feature": "presents the",
+        "logit_contribution": 0.21591535210609436
+      },
+      {
+        "feature": "well spent",
+        "logit_contribution": 0.2141270935535431
+      }
+    ]
+  },
+  {
+    "test_index": 47278,
+    "source_id": 47278,
+    "group": "false_positive",
+    "true_label": 0,
+    "predicted_label": 1,
+    "positive_probability": 0.9899728298187256,
+    "excerpt": "Teach Your Children Socialism...: At first, I found this book thoroughly enjoyable. My son will learn to share and delight",
+    "original_tokens": 71,
+    "method": "exact TF-IDF feature contribution to the positive-class logit",
+    "contributions": [
+      {
+        "feature": "enjoyable",
+        "logit_contribution": 0.42602017521858215
+      },
+      {
+        "feature": "fascinating",
+        "logit_contribution": 0.41366511583328247
+      },
+      {
+        "feature": "thoroughly enjoyable",
+        "logit_contribution": 0.3558909595012665
+      },
+      {
+        "feature": "delight",
+        "logit_contribution": 0.30039191246032715
+      },
+      {
+        "feature": "today !",
+        "logit_contribution": 0.288056343793869
+      },
+      {
+        "feature": "share",
+        "logit_contribution": 0.26505589485168457
+      },
+      {
+        "feature": "to share",
+        "logit_contribution": 0.25640812516212463
+      },
+      {
+        "feature": "at first",
+        "logit_contribution": 0.2455948442220688
+      },
+      {
+        "feature": "moment and",
+        "logit_contribution": 0.22710317373275757
+      },
+      {
+        "feature": "teaches",
+        "logit_contribution": 0.22076280415058136
+      },
+      {
+        "feature": "must",
+        "logit_contribution": 0.20830591022968292
+      },
+      {
+        "feature": "a book",
+        "logit_contribution": -0.2026350051164627
+      }
+    ]
+  },
+  {
+    "test_index": 148535,
+    "source_id": 148535,
+    "group": "false_negative",
+    "true_label": 1,
+    "predicted_label": 0,
+    "positive_probability": 0.25004705786705017,
+    "excerpt": "Sonny Landhum's sex movie before he turn main stream: SYLVIA is a porn film with a very thin story. Just",
+    "original_tokens": 145,
+    "method": "exact TF-IDF feature contribution to the positive-class logit",
+    "contributions": [
+      {
+        "feature": "excellent",
+        "logit_contribution": 0.3879571259021759
+      },
+      {
+        "feature": "better than",
+        "logit_contribution": 0.35548439621925354
+      },
+      {
+        "feature": "porn",
+        "logit_contribution": -0.3123149871826172
+      },
+      {
+        "feature": "be missed",
+        "logit_contribution": 0.2591959238052368
+      },
+      {
+        "feature": "sex",
+        "logit_contribution": -0.24890750646591187
+      },
+      {
+        "feature": "apparently",
+        "logit_contribution": -0.2324853390455246
+      },
+      {
+        "feature": "that's it",
+        "logit_contribution": -0.2316625565290451
+      },
+      {
+        "feature": "thin",
+        "logit_contribution": -0.19174577295780182
+      },
+      {
+        "feature": "and apparently",
+        "logit_contribution": -0.18535137176513672
+      },
+      {
+        "feature": "the audience",
+        "logit_contribution": 0.1780034601688385
+      },
+      {
+        "feature": "money",
+        "logit_contribution": -0.17326632142066956
+      },
+      {
+        "feature": "a excellent",
+        "logit_contribution": 0.1701197326183319
+      }
+    ]
+  },
+  {
+    "test_index": 310475,
+    "source_id": 310475,
+    "group": "false_negative",
+    "true_label": 1,
+    "predicted_label": 0,
+    "positive_probability": 0.4044710695743561,
+    "excerpt": "Good System: Sony DAV-X1 Platinum DVD Dream Home Theater SystemGreat system except poor instructions for use of remote",
+    "original_tokens": 19,
+    "method": "exact TF-IDF feature contribution to the positive-class logit",
+    "contributions": [
+      {
+        "feature": "poor",
+        "logit_contribution": -1.3375334739685059
+      },
+      {
+        "feature": "good",
+        "logit_contribution": 0.5464485287666321
+      },
+      {
+        "feature": "home theater",
+        "logit_contribution": 0.25524595379829407
+      },
+      {
+        "feature": "except",
+        "logit_contribution": -0.23952224850654602
+      },
+      {
+        "feature": "sony",
+        "logit_contribution": -0.22526411712169647
+      },
+      {
+        "feature": "system",
+        "logit_contribution": 0.22144147753715515
+      },
+      {
+        "feature": "dream",
+        "logit_contribution": 0.1661261022090912
+      },
+      {
+        "feature": "use of",
+        "logit_contribution": -0.11195123195648193
+      },
+      {
+        "feature": "instructions",
+        "logit_contribution": 0.10932928323745728
+      },
+      {
+        "feature": "home",
+        "logit_contribution": 0.09939033538103104
+      },
+      {
+        "feature": "instructions for",
+        "logit_contribution": 0.08545634895563126
+      },
+      {
+        "feature": "theater",
+        "logit_contribution": 0.07032851129770279
+      }
+    ]
+  },
+  {
+    "test_index": 71842,
+    "source_id": 71842,
+    "group": "false_negative",
+    "true_label": 1,
+    "predicted_label": 0,
+    "positive_probability": 0.4440154433250427,
+    "excerpt": "Excellent Toaster oven, Amazon verified: I bought this more expensive model based almost entirely on the Amazon reviews. We're very",
+    "original_tokens": 116,
+    "method": "exact TF-IDF feature contribution to the positive-class logit",
+    "contributions": [
+      {
+        "feature": "excellent",
+        "logit_contribution": 0.4207739233970642
+      },
+      {
+        "feature": "not",
+        "logit_contribution": -0.3820684254169464
+      },
+      {
+        "feature": "would not",
+        "logit_contribution": -0.36826813220977783
+      },
+      {
+        "feature": "very happy",
+        "logit_contribution": 0.35734331607818604
+      },
+      {
+        "feature": "exactly as",
+        "logit_contribution": 0.31258782744407654
+      },
+      {
+        "feature": "just enough",
+        "logit_contribution": 0.28209272027015686
+      },
+      {
+        "feature": "positive reviews",
+        "logit_contribution": -0.2580114006996155
+      },
+      {
+        "feature": "will not",
+        "logit_contribution": -0.2417241930961609
+      },
+      {
+        "feature": "exactly",
+        "logit_contribution": 0.22926385700702667
+      },
+      {
+        "feature": "the positive",
+        "logit_contribution": -0.19789355993270874
+      },
+      {
+        "feature": "detailed",
+        "logit_contribution": 0.18818576633930206
+      },
+      {
+        "feature": "money",
+        "logit_contribution": -0.18792270123958588
+      }
+    ]
+  },
+  {
+    "test_index": 370154,
+    "source_id": 370154,
+    "group": "false_negative",
+    "true_label": 1,
+    "predicted_label": 0,
+    "positive_probability": 0.05334070324897766,
+    "excerpt": "zombies rule: I enjoyed how the characters have gotten over their guilt for killing. They are more aggressive. I dont",
+    "original_tokens": 87,
+    "method": "exact TF-IDF feature contribution to the positive-class logit",
+    "contributions": [
+      {
+        "feature": "stupid",
+        "logit_contribution": -0.4708706736564636
+      },
+      {
+        "feature": "i enjoyed",
+        "logit_contribution": 0.3873303532600403
+      },
+      {
+        "feature": "died",
+        "logit_contribution": -0.372476190328598
+      },
+      {
+        "feature": "at all",
+        "logit_contribution": -0.34707173705101013
+      },
+      {
+        "feature": "stopped",
+        "logit_contribution": -0.3432789742946625
+      },
+      {
+        "feature": "enjoyed",
+        "logit_contribution": 0.33903419971466064
+      },
+      {
+        "feature": "doesnt",
+        "logit_contribution": -0.3387947380542755
+      },
+      {
+        "feature": "promising",
+        "logit_contribution": -0.3202783465385437
+      },
+      {
+        "feature": "should not",
+        "logit_contribution": -0.28114786744117737
+      },
+      {
+        "feature": "i hate",
+        "logit_contribution": -0.27531275153160095
+      },
+      {
+        "feature": "not",
+        "logit_contribution": -0.23403820395469666
+      },
+      {
+        "feature": "dont",
+        "logit_contribution": -0.2224178910255432
+      }
+    ]
+  }
+]

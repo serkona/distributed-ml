@@ -1,0 +1,1170 @@
+[
+  {
+    "test_index": 177501,
+    "source_id": 177501,
+    "group": "correct_negative",
+    "true_label": 0,
+    "predicted_label": 0,
+    "positive_probability": 0.004457153845578432,
+    "excerpt": "Horrible movie, 1hr and 36 mins of a guy in a box: The whole 1hr and 36 mins of this",
+    "original_tokens": 79,
+    "method": "probability change when one token is replaced with <unk>; not a causal explanation",
+    "contributions": [
+      {
+        "token_position": 0,
+        "token": "horrible",
+        "positive_probability_change": -0.02044894313439727
+      },
+      {
+        "token_position": 44,
+        "token": "forwarded",
+        "positive_probability_change": -0.00618476839736104
+      },
+      {
+        "token_position": 1,
+        "token": "movie",
+        "positive_probability_change": -0.005489449482411146
+      },
+      {
+        "token_position": 73,
+        "token": "want",
+        "positive_probability_change": -0.004705232102423906
+      },
+      {
+        "token_position": 64,
+        "token": "asleep",
+        "positive_probability_change": -0.004280362743884325
+      },
+      {
+        "token_position": 40,
+        "token": "bored",
+        "positive_probability_change": -0.003341145347803831
+      },
+      {
+        "token_position": 74,
+        "token": "a",
+        "positive_probability_change": -0.00291262986138463
+      },
+      {
+        "token_position": 67,
+        "token": "the",
+        "positive_probability_change": 0.002412286354228854
+      },
+      {
+        "token_position": 4,
+        "token": "36",
+        "positive_probability_change": -0.002400002907961607
+      },
+      {
+        "token_position": 66,
+        "token": "is",
+        "positive_probability_change": 0.0023698422592133284
+      },
+      {
+        "token_position": 33,
+        "token": "box",
+        "positive_probability_change": -0.002217418048530817
+      },
+      {
+        "token_position": 42,
+        "token": "death",
+        "positive_probability_change": 0.002213200321421027
+      }
+    ]
+  },
+  {
+    "test_index": 36604,
+    "source_id": 36604,
+    "group": "correct_negative",
+    "true_label": 0,
+    "predicted_label": 0,
+    "positive_probability": 0.1428113877773285,
+    "excerpt": "Don't listen to waht the industry is telling you.: Another example of the mainstream music industry trying to force us",
+    "original_tokens": 108,
+    "method": "probability change when one token is replaced with <unk>; not a causal explanation",
+    "contributions": [
+      {
+        "token_position": 73,
+        "token": "yawn",
+        "positive_probability_change": -0.10506239533424377
+      },
+      {
+        "token_position": 55,
+        "token": "finest",
+        "positive_probability_change": 0.10111766681075096
+      },
+      {
+        "token_position": 56,
+        "token": "here",
+        "positive_probability_change": 0.06102456897497177
+      },
+      {
+        "token_position": 59,
+        "token": "no",
+        "positive_probability_change": -0.053566738963127136
+      },
+      {
+        "token_position": 77,
+        "token": "off",
+        "positive_probability_change": -0.051968157291412354
+      },
+      {
+        "token_position": 57,
+        "token": "this",
+        "positive_probability_change": 0.04864666610956192
+      },
+      {
+        "token_position": 17,
+        "token": "to",
+        "positive_probability_change": -0.04719078540802002
+      },
+      {
+        "token_position": 49,
+        "token": "sickening",
+        "positive_probability_change": -0.04699750244617462
+      },
+      {
+        "token_position": 74,
+        "token": "can",
+        "positive_probability_change": 0.04281120002269745
+      },
+      {
+        "token_position": 50,
+        "token": "manufactured",
+        "positive_probability_change": -0.041608765721321106
+      },
+      {
+        "token_position": 82,
+        "token": "machine",
+        "positive_probability_change": -0.036551788449287415
+      },
+      {
+        "token_position": 58,
+        "token": "is",
+        "positive_probability_change": 0.0364566296339035
+      }
+    ]
+  },
+  {
+    "test_index": 263014,
+    "source_id": 263014,
+    "group": "correct_negative",
+    "true_label": 0,
+    "predicted_label": 0,
+    "positive_probability": 0.000544763111975044,
+    "excerpt": "Phone stops working after few weeks: In my case Handset stopped working, it was dead.When i called up motorola they",
+    "original_tokens": 86,
+    "method": "probability change when one token is replaced with <unk>; not a causal explanation",
+    "contributions": [
+      {
+        "token_position": 10,
+        "token": "stopped",
+        "positive_probability_change": -0.0009637006442062557
+      },
+      {
+        "token_position": 84,
+        "token": "bad",
+        "positive_probability_change": -0.0007471269345842302
+      },
+      {
+        "token_position": 72,
+        "token": "defective",
+        "positive_probability_change": -0.0005216727149672806
+      },
+      {
+        "token_position": 27,
+        "token": "warranty",
+        "positive_probability_change": -0.00029955338686704636
+      },
+      {
+        "token_position": 9,
+        "token": "handset",
+        "positive_probability_change": -0.0002459546085447073
+      },
+      {
+        "token_position": 64,
+        "token": "replace",
+        "positive_probability_change": -0.0002459071110934019
+      },
+      {
+        "token_position": 12,
+        "token": "it",
+        "positive_probability_change": -0.00023997947573661804
+      },
+      {
+        "token_position": 11,
+        "token": "working",
+        "positive_probability_change": -0.00022192375035956502
+      },
+      {
+        "token_position": 40,
+        "token": "finally",
+        "positive_probability_change": 0.00019738401169888675
+      },
+      {
+        "token_position": 73,
+        "token": "product",
+        "positive_probability_change": -0.0001820391626097262
+      },
+      {
+        "token_position": 70,
+        "token": "sell",
+        "positive_probability_change": -0.00017526920419186354
+      },
+      {
+        "token_position": 65,
+        "token": "it",
+        "positive_probability_change": 0.00017045720596797764
+      }
+    ]
+  },
+  {
+    "test_index": 310356,
+    "source_id": 310356,
+    "group": "correct_negative",
+    "true_label": 0,
+    "predicted_label": 0,
+    "positive_probability": 0.17332491278648376,
+    "excerpt": "Warning, CD and Text not clearly related: Teach Yourself Chinese contains a major instructional flaw in that there is no",
+    "original_tokens": 141,
+    "method": "probability change when one token is replaced with <unk>; not a causal explanation",
+    "contributions": [
+      {
+        "token_position": 44,
+        "token": "good",
+        "positive_probability_change": 0.12707950174808502
+      },
+      {
+        "token_position": 4,
+        "token": "not",
+        "positive_probability_change": -0.0967555046081543
+      },
+      {
+        "token_position": 45,
+        "token": "job",
+        "positive_probability_change": 0.09220962971448898
+      },
+      {
+        "token_position": 5,
+        "token": "clearly",
+        "positive_probability_change": -0.09207239747047424
+      },
+      {
+        "token_position": 56,
+        "token": "the",
+        "positive_probability_change": -0.08285531401634216
+      },
+      {
+        "token_position": 75,
+        "token": "a",
+        "positive_probability_change": 0.07981415838003159
+      },
+      {
+        "token_position": 76,
+        "token": "slight",
+        "positive_probability_change": 0.060803212225437164
+      },
+      {
+        "token_position": 115,
+        "token": "frustrated",
+        "positive_probability_change": -0.060709163546562195
+      },
+      {
+        "token_position": 59,
+        "token": "not",
+        "positive_probability_change": -0.05932335555553436
+      },
+      {
+        "token_position": 6,
+        "token": "related",
+        "positive_probability_change": -0.05842195451259613
+      },
+      {
+        "token_position": 74,
+        "token": "is",
+        "positive_probability_change": 0.057234667241573334
+      },
+      {
+        "token_position": 47,
+        "token": "explaining",
+        "positive_probability_change": 0.0482122004032135
+      }
+    ]
+  },
+  {
+    "test_index": 278603,
+    "source_id": 278603,
+    "group": "correct_positive",
+    "true_label": 1,
+    "predicted_label": 1,
+    "positive_probability": 0.9946897029876709,
+    "excerpt": "A good reference for all parents: This book is a homeschooling 'must have', yet, I found Charlotte Mason Summaries to",
+    "original_tokens": 78,
+    "method": "probability change when one token is replaced with <unk>; not a causal explanation",
+    "contributions": [
+      {
+        "token_position": 60,
+        "token": "easy",
+        "positive_probability_change": 0.02530503273010254
+      },
+      {
+        "token_position": 65,
+        "token": "recommend",
+        "positive_probability_change": 0.008585155010223389
+      },
+      {
+        "token_position": 66,
+        "token": "this",
+        "positive_probability_change": 0.008310675621032715
+      },
+      {
+        "token_position": 59,
+        "token": "very",
+        "positive_probability_change": 0.006043672561645508
+      },
+      {
+        "token_position": 61,
+        "token": "to",
+        "positive_probability_change": 0.004329800605773926
+      },
+      {
+        "token_position": 39,
+        "token": "good",
+        "positive_probability_change": 0.00357133150100708
+      },
+      {
+        "token_position": 38,
+        "token": "a",
+        "positive_probability_change": 0.00248873233795166
+      },
+      {
+        "token_position": 63,
+        "token": "i",
+        "positive_probability_change": 0.002410888671875
+      },
+      {
+        "token_position": 37,
+        "token": "is",
+        "positive_probability_change": 0.001977205276489258
+      },
+      {
+        "token_position": 64,
+        "token": "would",
+        "positive_probability_change": 0.001958191394805908
+      },
+      {
+        "token_position": 62,
+        "token": "understand",
+        "positive_probability_change": 0.0017510056495666504
+      },
+      {
+        "token_position": 36,
+        "token": "it",
+        "positive_probability_change": 0.0015409588813781738
+      }
+    ]
+  },
+  {
+    "test_index": 79128,
+    "source_id": 79128,
+    "group": "correct_positive",
+    "true_label": 1,
+    "predicted_label": 1,
+    "positive_probability": 0.9958277344703674,
+    "excerpt": "love among the ruins: a really provocative, interestingly written and performed Grandaddy special that manages to touch on some heartbreaking",
+    "original_tokens": 127,
+    "method": "probability change when one token is replaced with <unk>; not a causal explanation",
+    "contributions": [
+      {
+        "token_position": 32,
+        "token": "great",
+        "positive_probability_change": 0.019657552242279053
+      },
+      {
+        "token_position": 26,
+        "token": "hypnotic",
+        "positive_probability_change": 0.004852175712585449
+      },
+      {
+        "token_position": 33,
+        "token": "humor",
+        "positive_probability_change": 0.00456082820892334
+      },
+      {
+        "token_position": 23,
+        "token": "surprisingly",
+        "positive_probability_change": 0.004099011421203613
+      },
+      {
+        "token_position": 36,
+        "token": "well",
+        "positive_probability_change": 0.0031224489212036133
+      },
+      {
+        "token_position": 24,
+        "token": "melodic",
+        "positive_probability_change": 0.002985537052154541
+      },
+      {
+        "token_position": 3,
+        "token": "ruins",
+        "positive_probability_change": -0.0028856396675109863
+      },
+      {
+        "token_position": 6,
+        "token": "provocative",
+        "positive_probability_change": 0.0023714303970336914
+      },
+      {
+        "token_position": 5,
+        "token": "really",
+        "positive_probability_change": -0.0016657710075378418
+      },
+      {
+        "token_position": 4,
+        "token": "a",
+        "positive_probability_change": -0.001446366310119629
+      },
+      {
+        "token_position": 122,
+        "token": "else",
+        "positive_probability_change": -0.0014304518699645996
+      },
+      {
+        "token_position": 35,
+        "token": "as",
+        "positive_probability_change": 0.001290440559387207
+      }
+    ]
+  },
+  {
+    "test_index": 36978,
+    "source_id": 36978,
+    "group": "correct_positive",
+    "true_label": 1,
+    "predicted_label": 1,
+    "positive_probability": 0.9831756353378296,
+    "excerpt": "always wonderful: every cd put out by the cure is wonderful! if you are a serious cure fan like me",
+    "original_tokens": 27,
+    "method": "probability change when one token is replaced with <unk>; not a causal explanation",
+    "contributions": [
+      {
+        "token_position": 10,
+        "token": "wonderful",
+        "positive_probability_change": 0.0349462628364563
+      },
+      {
+        "token_position": 24,
+        "token": "this",
+        "positive_probability_change": 0.03178662061691284
+      },
+      {
+        "token_position": 1,
+        "token": "wonderful",
+        "positive_probability_change": 0.014193177223205566
+      },
+      {
+        "token_position": 8,
+        "token": "cure",
+        "positive_probability_change": -0.013758182525634766
+      },
+      {
+        "token_position": 25,
+        "token": "cd",
+        "positive_probability_change": 0.012226879596710205
+      },
+      {
+        "token_position": 9,
+        "token": "is",
+        "positive_probability_change": 0.011319220066070557
+      },
+      {
+        "token_position": 2,
+        "token": "every",
+        "positive_probability_change": 0.010933637619018555
+      },
+      {
+        "token_position": 17,
+        "token": "cure",
+        "positive_probability_change": -0.00962519645690918
+      },
+      {
+        "token_position": 12,
+        "token": "if",
+        "positive_probability_change": -0.009375810623168945
+      },
+      {
+        "token_position": 22,
+        "token": "should",
+        "positive_probability_change": 0.008099555969238281
+      },
+      {
+        "token_position": 26,
+        "token": "!",
+        "positive_probability_change": 0.0063661932945251465
+      },
+      {
+        "token_position": 3,
+        "token": "cd",
+        "positive_probability_change": 0.005375504493713379
+      }
+    ]
+  },
+  {
+    "test_index": 209672,
+    "source_id": 209672,
+    "group": "correct_positive",
+    "true_label": 1,
+    "predicted_label": 1,
+    "positive_probability": 0.6200621724128723,
+    "excerpt": "Good book, but only for french defence starters: Im aware that very recently, and especially throughout this year (2006) there",
+    "original_tokens": 174,
+    "method": "probability change when one token is replaced with <unk>; not a causal explanation",
+    "contributions": [
+      {
+        "token_position": 161,
+        "token": "recommended",
+        "positive_probability_change": 0.15896150469779968
+      },
+      {
+        "token_position": 166,
+        "token": "best",
+        "positive_probability_change": 0.13636595010757446
+      },
+      {
+        "token_position": 16,
+        "token": "this",
+        "positive_probability_change": 0.11438876390457153
+      },
+      {
+        "token_position": 160,
+        "token": "nicely",
+        "positive_probability_change": 0.10653549432754517
+      },
+      {
+        "token_position": 120,
+        "token": "not",
+        "positive_probability_change": -0.1060834527015686
+      },
+      {
+        "token_position": 14,
+        "token": "especially",
+        "positive_probability_change": 0.09912830591201782
+      },
+      {
+        "token_position": 3,
+        "token": "only",
+        "positive_probability_change": -0.07828295230865479
+      },
+      {
+        "token_position": 12,
+        "token": "recently",
+        "positive_probability_change": 0.07811987400054932
+      },
+      {
+        "token_position": 2,
+        "token": "but",
+        "positive_probability_change": -0.07671260833740234
+      },
+      {
+        "token_position": 102,
+        "token": "trying",
+        "positive_probability_change": -0.06777346134185791
+      },
+      {
+        "token_position": 125,
+        "token": "but",
+        "positive_probability_change": -0.06528949737548828
+      },
+      {
+        "token_position": 99,
+        "token": "this",
+        "positive_probability_change": -0.06326311826705933
+      }
+    ]
+  },
+  {
+    "test_index": 283691,
+    "source_id": 283691,
+    "group": "false_positive",
+    "true_label": 0,
+    "predicted_label": 1,
+    "positive_probability": 0.805031418800354,
+    "excerpt": "Minutia Alert!: Chock full of brilliant glimpses of the obvious. Only someone trained as an engineer could take a few",
+    "original_tokens": 70,
+    "method": "probability change when one token is replaced with <unk>; not a causal explanation",
+    "contributions": [
+      {
+        "token_position": 6,
+        "token": "brilliant",
+        "positive_probability_change": 0.15248167514801025
+      },
+      {
+        "token_position": 41,
+        "token": "you",
+        "positive_probability_change": 0.10015720129013062
+      },
+      {
+        "token_position": 7,
+        "token": "glimpses",
+        "positive_probability_change": 0.0828864574432373
+      },
+      {
+        "token_position": 10,
+        "token": "obvious",
+        "positive_probability_change": -0.0723118782043457
+      },
+      {
+        "token_position": 32,
+        "token": "the",
+        "positive_probability_change": 0.06143695116043091
+      },
+      {
+        "token_position": 11,
+        "token": "only",
+        "positive_probability_change": -0.05425018072128296
+      },
+      {
+        "token_position": 1,
+        "token": "alert",
+        "positive_probability_change": -0.05397593975067139
+      },
+      {
+        "token_position": 9,
+        "token": "the",
+        "positive_probability_change": -0.04721790552139282
+      },
+      {
+        "token_position": 12,
+        "token": "someone",
+        "positive_probability_change": -0.0454707145690918
+      },
+      {
+        "token_position": 53,
+        "token": "you",
+        "positive_probability_change": 0.0438191294670105
+      },
+      {
+        "token_position": 30,
+        "token": "book",
+        "positive_probability_change": 0.042233049869537354
+      },
+      {
+        "token_position": 35,
+        "token": "keeping",
+        "positive_probability_change": 0.039521872997283936
+      }
+    ]
+  },
+  {
+    "test_index": 199542,
+    "source_id": 199542,
+    "group": "false_positive",
+    "true_label": 0,
+    "predicted_label": 1,
+    "positive_probability": 0.6094523072242737,
+    "excerpt": "Good Idea, Wrong Setting: Whether Noel Hynd (as \"reviewer\" Natalie Hernandez)is taking swipes at Ferrigno or not, he is right.This",
+    "original_tokens": 86,
+    "method": "probability change when one token is replaced with <unk>; not a causal explanation",
+    "contributions": [
+      {
+        "token_position": 66,
+        "token": "eastern",
+        "positive_probability_change": 0.3242056667804718
+      },
+      {
+        "token_position": 67,
+        "token": "south",
+        "positive_probability_change": 0.23899495601654053
+      },
+      {
+        "token_position": 64,
+        "token": "growing",
+        "positive_probability_change": 0.20341497659683228
+      },
+      {
+        "token_position": 21,
+        "token": "this",
+        "positive_probability_change": -0.1744031310081482
+      },
+      {
+        "token_position": 17,
+        "token": "not",
+        "positive_probability_change": -0.1622568964958191
+      },
+      {
+        "token_position": 19,
+        "token": "is",
+        "positive_probability_change": 0.15394830703735352
+      },
+      {
+        "token_position": 22,
+        "token": "would",
+        "positive_probability_change": -0.13805711269378662
+      },
+      {
+        "token_position": 27,
+        "token": "better",
+        "positive_probability_change": -0.13595831394195557
+      },
+      {
+        "token_position": 23,
+        "token": "have",
+        "positive_probability_change": -0.12417995929718018
+      },
+      {
+        "token_position": 43,
+        "token": "folks",
+        "positive_probability_change": -0.10106879472732544
+      },
+      {
+        "token_position": 81,
+        "token": "force",
+        "positive_probability_change": 0.10040885210037231
+      },
+      {
+        "token_position": 26,
+        "token": "much",
+        "positive_probability_change": -0.08664190769195557
+      }
+    ]
+  },
+  {
+    "test_index": 311392,
+    "source_id": 311392,
+    "group": "false_positive",
+    "true_label": 0,
+    "predicted_label": 1,
+    "positive_probability": 0.7083959579467773,
+    "excerpt": "Sometimes it works, sometimes it doesn't: Flakey, like nearly all of D-Link's wireless products.Some days it works, connecting fine to",
+    "original_tokens": 59,
+    "method": "probability change when one token is replaced with <unk>; not a causal explanation",
+    "contributions": [
+      {
+        "token_position": 32,
+        "token": "won't",
+        "positive_probability_change": -0.27845484018325806
+      },
+      {
+        "token_position": 33,
+        "token": "connect",
+        "positive_probability_change": -0.2517252564430237
+      },
+      {
+        "token_position": 47,
+        "token": "well",
+        "positive_probability_change": 0.21690019965171814
+      },
+      {
+        "token_position": 46,
+        "token": "very",
+        "positive_probability_change": 0.21351280808448792
+      },
+      {
+        "token_position": 49,
+        "token": "nice",
+        "positive_probability_change": 0.1782028079032898
+      },
+      {
+        "token_position": 45,
+        "token": "works",
+        "positive_probability_change": 0.15318799018859863
+      },
+      {
+        "token_position": 34,
+        "token": "at",
+        "positive_probability_change": -0.11956214904785156
+      },
+      {
+        "token_position": 20,
+        "token": "fine",
+        "positive_probability_change": 0.10520368814468384
+      },
+      {
+        "token_position": 35,
+        "token": "all",
+        "positive_probability_change": -0.08114451169967651
+      },
+      {
+        "token_position": 7,
+        "token": "like",
+        "positive_probability_change": -0.0768585205078125
+      },
+      {
+        "token_position": 30,
+        "token": "sometimes",
+        "positive_probability_change": 0.07573771476745605
+      },
+      {
+        "token_position": 8,
+        "token": "nearly",
+        "positive_probability_change": -0.07514744997024536
+      }
+    ]
+  },
+  {
+    "test_index": 47466,
+    "source_id": 47466,
+    "group": "false_positive",
+    "true_label": 0,
+    "predicted_label": 1,
+    "positive_probability": 0.8627599477767944,
+    "excerpt": "Not challenging enough: My five year old got this for Christmas and he was bored within an hour. He loves",
+    "original_tokens": 83,
+    "method": "probability change when one token is replaced with <unk>; not a causal explanation",
+    "contributions": [
+      {
+        "token_position": 29,
+        "token": "great",
+        "positive_probability_change": 0.4909077286720276
+      },
+      {
+        "token_position": 33,
+        "token": "missions",
+        "positive_probability_change": 0.1347995400428772
+      },
+      {
+        "token_position": 30,
+        "token": "gift",
+        "positive_probability_change": 0.13159418106079102
+      },
+      {
+        "token_position": 31,
+        "token": "but",
+        "positive_probability_change": -0.10826212167739868
+      },
+      {
+        "token_position": 0,
+        "token": "not",
+        "positive_probability_change": -0.10573196411132812
+      },
+      {
+        "token_position": 36,
+        "token": "easy",
+        "positive_probability_change": 0.10556578636169434
+      },
+      {
+        "token_position": 1,
+        "token": "challenging",
+        "positive_probability_change": -0.07958579063415527
+      },
+      {
+        "token_position": 14,
+        "token": "bored",
+        "positive_probability_change": -0.07666856050491333
+      },
+      {
+        "token_position": 26,
+        "token": "this",
+        "positive_probability_change": 0.05515921115875244
+      },
+      {
+        "token_position": 2,
+        "token": "enough",
+        "positive_probability_change": -0.05486881732940674
+      },
+      {
+        "token_position": 68,
+        "token": "level",
+        "positive_probability_change": 0.054668128490448
+      },
+      {
+        "token_position": 35,
+        "token": "so",
+        "positive_probability_change": 0.052937209606170654
+      }
+    ]
+  },
+  {
+    "test_index": 146441,
+    "source_id": 146441,
+    "group": "false_negative",
+    "true_label": 1,
+    "predicted_label": 0,
+    "positive_probability": 0.09325262904167175,
+    "excerpt": "the navaho: i only watched this movie because i thought it would be about the american native indians and the",
+    "original_tokens": 101,
+    "method": "probability change when one token is replaced with <unk>; not a causal explanation",
+    "contributions": [
+      {
+        "token_position": 86,
+        "token": "waste",
+        "positive_probability_change": -0.5161228477954865
+      },
+      {
+        "token_position": 85,
+        "token": "total",
+        "positive_probability_change": -0.2529037892818451
+      },
+      {
+        "token_position": 51,
+        "token": "stars",
+        "positive_probability_change": 0.07838913984596729
+      },
+      {
+        "token_position": 87,
+        "token": "of",
+        "positive_probability_change": -0.07822328805923462
+      },
+      {
+        "token_position": 50,
+        "token": "five",
+        "positive_probability_change": 0.06377967819571495
+      },
+      {
+        "token_position": 89,
+        "token": "i",
+        "positive_probability_change": -0.04576566815376282
+      },
+      {
+        "token_position": 88,
+        "token": "energy",
+        "positive_probability_change": -0.045435428619384766
+      },
+      {
+        "token_position": 34,
+        "token": "minor",
+        "positive_probability_change": 0.029553376138210297
+      },
+      {
+        "token_position": 84,
+        "token": "a",
+        "positive_probability_change": -0.029286853969097137
+      },
+      {
+        "token_position": 54,
+        "token": "whatever",
+        "positive_probability_change": 0.025757186114788055
+      },
+      {
+        "token_position": 80,
+        "token": "this",
+        "positive_probability_change": -0.024418428540229797
+      },
+      {
+        "token_position": 5,
+        "token": "this",
+        "positive_probability_change": 0.023845024406909943
+      }
+    ]
+  },
+  {
+    "test_index": 309422,
+    "source_id": 309422,
+    "group": "false_negative",
+    "true_label": 1,
+    "predicted_label": 0,
+    "positive_probability": 0.02702488750219345,
+    "excerpt": "Point of Light: Was looking for Point of Light and found this. Problem is I did not see that it",
+    "original_tokens": 35,
+    "method": "probability change when one token is replaced with <unk>; not a causal explanation",
+    "contributions": [
+      {
+        "token_position": 16,
+        "token": "not",
+        "positive_probability_change": -0.12267770618200302
+      },
+      {
+        "token_position": 12,
+        "token": "problem",
+        "positive_probability_change": -0.10727960616350174
+      },
+      {
+        "token_position": 34,
+        "token": "elsewhere",
+        "positive_probability_change": -0.034197475761175156
+      },
+      {
+        "token_position": 21,
+        "token": "a",
+        "positive_probability_change": 0.01443514320999384
+      },
+      {
+        "token_position": 22,
+        "token": "cassette",
+        "positive_probability_change": 0.011224428191781044
+      },
+      {
+        "token_position": 3,
+        "token": "was",
+        "positive_probability_change": -0.00971948355436325
+      },
+      {
+        "token_position": 25,
+        "token": "wanted",
+        "positive_probability_change": -0.009583692997694016
+      },
+      {
+        "token_position": 11,
+        "token": "this",
+        "positive_probability_change": 0.009305071085691452
+      },
+      {
+        "token_position": 13,
+        "token": "is",
+        "positive_probability_change": -0.008204169571399689
+      },
+      {
+        "token_position": 6,
+        "token": "point",
+        "positive_probability_change": -0.005956321954727173
+      },
+      {
+        "token_position": 15,
+        "token": "did",
+        "positive_probability_change": -0.005916327238082886
+      },
+      {
+        "token_position": 27,
+        "token": "cd",
+        "positive_probability_change": 0.005648251622915268
+      }
+    ]
+  },
+  {
+    "test_index": 71498,
+    "source_id": 71498,
+    "group": "false_negative",
+    "true_label": 1,
+    "predicted_label": 0,
+    "positive_probability": 0.051280997693538666,
+    "excerpt": "Can't go wrong: I've been using Arctic Silver for years.I haven't found anything better for my purposes.I've purchased it dozens",
+    "original_tokens": 78,
+    "method": "probability change when one token is replaced with <unk>; not a causal explanation",
+    "contributions": [
+      {
+        "token_position": 40,
+        "token": "didn't",
+        "positive_probability_change": -0.18391843885183334
+      },
+      {
+        "token_position": 41,
+        "token": "buy",
+        "positive_probability_change": -0.053523510694503784
+      },
+      {
+        "token_position": 64,
+        "token": "can't",
+        "positive_probability_change": -0.042749375104904175
+      },
+      {
+        "token_position": 29,
+        "token": "problem",
+        "positive_probability_change": -0.030975744128227234
+      },
+      {
+        "token_position": 71,
+        "token": "name",
+        "positive_probability_change": -0.02430000901222229
+      },
+      {
+        "token_position": 72,
+        "token": "but",
+        "positive_probability_change": 0.02360185608267784
+      },
+      {
+        "token_position": 63,
+        "token": "i",
+        "positive_probability_change": -0.02351658046245575
+      },
+      {
+        "token_position": 65,
+        "token": "even",
+        "positive_probability_change": -0.02144191414117813
+      },
+      {
+        "token_position": 75,
+        "token": "you",
+        "positive_probability_change": 0.020433491095900536
+      },
+      {
+        "token_position": 18,
+        "token": "i've",
+        "positive_probability_change": 0.019902538508176804
+      },
+      {
+        "token_position": 16,
+        "token": "my",
+        "positive_probability_change": 0.018744025379419327
+      },
+      {
+        "token_position": 68,
+        "token": "to",
+        "positive_probability_change": -0.01769549399614334
+      }
+    ]
+  },
+  {
+    "test_index": 369583,
+    "source_id": 369583,
+    "group": "false_negative",
+    "true_label": 1,
+    "predicted_label": 0,
+    "positive_probability": 0.16030707955360413,
+    "excerpt": "Comfy and Cozy and Ugly: I feel like a 75 year old man when I look at this thing. Am",
+    "original_tokens": 86,
+    "method": "probability change when one token is replaced with <unk>; not a causal explanation",
+    "contributions": [
+      {
+        "token_position": 23,
+        "token": "crippled",
+        "positive_probability_change": -0.3349241018295288
+      },
+      {
+        "token_position": 25,
+        "token": "whiney",
+        "positive_probability_change": -0.15070903301239014
+      },
+      {
+        "token_position": 4,
+        "token": "ugly",
+        "positive_probability_change": -0.12461170554161072
+      },
+      {
+        "token_position": 69,
+        "token": "comfortable",
+        "positive_probability_change": 0.12259754911065102
+      },
+      {
+        "token_position": 22,
+        "token": "so",
+        "positive_probability_change": -0.09562063217163086
+      },
+      {
+        "token_position": 68,
+        "token": "very",
+        "positive_probability_change": 0.0955275371670723
+      },
+      {
+        "token_position": 67,
+        "token": "this",
+        "positive_probability_change": 0.07059332728385925
+      },
+      {
+        "token_position": 46,
+        "token": "though",
+        "positive_probability_change": 0.07014933228492737
+      },
+      {
+        "token_position": 43,
+        "token": "apparently",
+        "positive_probability_change": -0.06876273453235626
+      },
+      {
+        "token_position": 5,
+        "token": "i",
+        "positive_probability_change": -0.058099985122680664
+      },
+      {
+        "token_position": 47,
+        "token": "i've",
+        "positive_probability_change": 0.048048436641693115
+      },
+      {
+        "token_position": 48,
+        "token": "only",
+        "positive_probability_change": 0.046652451157569885
+      }
+    ]
+  }
+]

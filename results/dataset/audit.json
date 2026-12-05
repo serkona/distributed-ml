@@ -1,0 +1,28 @@
+{
+  "test_rows": 400000,
+  "test_classes": [
+    200000,
+    200000
+  ],
+  "test_duplicate_rows": 4,
+  "test_conflicting_hashes": 0,
+  "train_rows": 3600000,
+  "train_classes": [
+    1800000,
+    1800000
+  ],
+  "train_duplicate_rows": 335,
+  "train_rows_matching_test": 85,
+  "train_conflicting_hashes": 1,
+  "train_selected_rows": 200000,
+  "validation_selected_rows": 20000,
+  "candidate_pool_sizes": {
+    "train_1": 1749695,
+    "train_0": 1749716,
+    "validation_0": 49942,
+    "validation_1": 50227
+  },
+  "selection_seconds": 171.81485346499994,
+  "duplicate_key": "blake2b-128 of lowercased whitespace-normalized full text",
+  "policy": "Official test retained; train/test overlaps and conflicting training groups excluded; train deduplicated."
+}

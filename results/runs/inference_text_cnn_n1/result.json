@@ -1,0 +1,102 @@
+{
+  "model": "text_cnn",
+  "mode": "inference",
+  "world_size": 1,
+  "rank": 0,
+  "global_batch": 256,
+  "local_batch": 256,
+  "threads_per_node": 8,
+  "config": {
+    "stage": "pilot",
+    "train_size": 200000,
+    "validation_size": 20000,
+    "seed": 42,
+    "max_length": 256,
+    "vocab_size": 20000,
+    "linear_features": 60000,
+    "global_batch": 256,
+    "epochs": 3,
+    "threads_per_node": 8,
+    "models": {
+      "linear": {
+        "learning_rate": 0.03
+      },
+      "mean_mlp": {
+        "learning_rate": 0.003,
+        "embedding_dim": 64,
+        "hidden_dim": 64
+      },
+      "text_cnn": {
+        "learning_rate": 0.001,
+        "embedding_dim": 64,
+        "channels": 32,
+        "kernel_sizes": [
+          3,
+          4,
+          5
+        ]
+      }
+    }
+  },
+  "dataset_id": "86c13ff620e9db727eae0d6e7f19198ddd9ac1656a056b04019d4bc7fe65fb1b",
+  "torch_version": "2.15.0+cpu",
+  "python_version": "3.12.3",
+  "hostname": "ml-worker-1",
+  "parameters": 1304769,
+  "started_at_utc": "2026-10-31T14:40:13.558441+00:00",
+  "source_sha256": {
+    "run.py": "aa6d214a895c5d886957b524464a6bb48e22148c6cd5f8f06a1d05b0db55a09d",
+    "models.py": "8cf6d7232ff18429f6c84973070594b5642db7ddafada256d344c8b1e268154a",
+    "._models.py": "7455fd06bcd5628da629776d784564ca1c0e81b4b8f27e2193ad09965aefe90d",
+    "prepare.py": "7f4194b08ad59cc013181cf2e1b467fc99c33526451df15c923df7fe89dd92d9",
+    "explain.py": "fb9889661e678b1ef9676f046d233515536aae2819dcb6c6e1f82fc9ae37c51b",
+    "._run.py": "7455fd06bcd5628da629776d784564ca1c0e81b4b8f27e2193ad09965aefe90d",
+    "._prepare.py": "7455fd06bcd5628da629776d784564ca1c0e81b4b8f27e2193ad09965aefe90d"
+  },
+  "checkpoint_sha256": "9c15c596316021200e015933e74a43c849b689bead2d745be31c732679854895",
+  "startup_seconds": 0.15996976899987203,
+  "timings": [
+    {
+      "seconds": 31.573101600999962,
+      "local_compute_seconds": 31.573098958999708,
+      "examples_per_second": 12669.011903072946
+    },
+    {
+      "seconds": 30.264142102000278,
+      "local_compute_seconds": 30.264139715000056,
+      "examples_per_second": 13216.961467199904
+    },
+    {
+      "seconds": 30.50345733899985,
+      "local_compute_seconds": 30.50345619100017,
+      "examples_per_second": 13113.267638963158
+    }
+  ],
+  "median_seconds": 30.50345733899985,
+  "test": {
+    "accuracy": 0.921455,
+    "f1": 0.9216434475087415,
+    "macro_f1": 0.9214545456911287,
+    "log_loss": 0.2068066350421709,
+    "roc_auc": 0.9744909957625001,
+    "confusion_matrix": [
+      [
+        183810,
+        16190
+      ],
+      [
+        15228,
+        184772
+      ]
+    ]
+  },
+  "examples": 400000,
+  "output_write_seconds": 0.0013173819997973624,
+  "process_seconds": 92.91925890099992,
+  "resources": {
+    "peak_rss_bytes": 930725888,
+    "cpu_seconds": 737.66,
+    "host_network_sent_bytes": 58622,
+    "host_network_received_bytes": 60440
+  }
+}

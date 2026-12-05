@@ -1,0 +1,94 @@
+{
+  "config": {
+    "stage": "pilot",
+    "train_size": 200000,
+    "validation_size": 20000,
+    "seed": 42,
+    "max_length": 256,
+    "vocab_size": 20000,
+    "linear_features": 60000,
+    "global_batch": 256,
+    "epochs": 3,
+    "threads_per_node": 8,
+    "models": {
+      "linear": {
+        "learning_rate": 0.03
+      },
+      "mean_mlp": {
+        "learning_rate": 0.003,
+        "embedding_dim": 64,
+        "hidden_dim": 64
+      },
+      "text_cnn": {
+        "learning_rate": 0.001,
+        "embedding_dim": 64,
+        "channels": 32,
+        "kernel_sizes": [
+          3,
+          4,
+          5
+        ]
+      }
+    }
+  },
+  "vocab_size": 20000,
+  "linear_features": 60000,
+  "splits": {
+    "train": {
+      "rows": 200000,
+      "classes": [
+        100000,
+        100000
+      ],
+      "length_percentiles": [
+        72.0,
+        148.0,
+        165.0,
+        186.0
+      ],
+      "truncated_fraction": 1e-05,
+      "empty_tokenized_rows": 0,
+      "linear_nnz": 20336400
+    },
+    "validation": {
+      "rows": 20000,
+      "classes": [
+        10000,
+        10000
+      ],
+      "length_percentiles": [
+        73.0,
+        149.0,
+        166.0,
+        186.0
+      ],
+      "truncated_fraction": 0.0,
+      "empty_tokenized_rows": 0,
+      "linear_nnz": 2046488
+    },
+    "test": {
+      "rows": 400000,
+      "classes": [
+        200000,
+        200000
+      ],
+      "length_percentiles": [
+        72.0,
+        147.0,
+        165.0,
+        185.0
+      ],
+      "truncated_fraction": 5e-06,
+      "empty_tokenized_rows": 0,
+      "linear_nnz": 40532481
+    }
+  },
+  "feature_seconds": 137.84647149800003,
+  "source": {
+    "url": "https://www.kaggle.com/api/v1/datasets/download/bittlingmayer/amazonreviews",
+    "sha256": "84900f1c3e34c43000ef0c00082b9eafcc69ead0d03661a70cf2095b97b41670",
+    "bytes": 517080965,
+    "download_seconds": 38.88872426100011
+  },
+  "dataset_id": "86c13ff620e9db727eae0d6e7f19198ddd9ac1656a056b04019d4bc7fe65fb1b"
+}

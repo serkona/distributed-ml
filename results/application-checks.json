@@ -1,0 +1,50 @@
+[
+  {
+    "model": "linear",
+    "stage": "full",
+    "nodes": 1,
+    "rows": 257,
+    "max_probability_difference": 0.0,
+    "order_preserved": true
+  },
+  {
+    "model": "linear",
+    "stage": "full",
+    "nodes": 2,
+    "rows": 257,
+    "max_probability_difference": 0.0,
+    "order_preserved": true
+  },
+  {
+    "model": "mean_mlp",
+    "stage": "full",
+    "nodes": 1,
+    "rows": 257,
+    "max_probability_difference": 0.0,
+    "order_preserved": true
+  },
+  {
+    "model": "mean_mlp",
+    "stage": "full",
+    "nodes": 2,
+    "rows": 257,
+    "max_probability_difference": 0.0,
+    "order_preserved": true
+  },
+  {
+    "model": "text_cnn",
+    "stage": "full",
+    "nodes": 1,
+    "rows": 257,
+    "max_probability_difference": 0.0,
+    "order_preserved": true
+  },
+  {
+    "model": "text_cnn",
+    "stage": "full",
+    "nodes": 2,
+    "rows": 257,
+    "max_probability_difference": 0.0,
+    "order_preserved": true
+  }
+]

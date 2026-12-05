@@ -1,0 +1,26 @@
+[
+  {
+    "minimum_tokens": 0,
+    "maximum_tokens_exclusive": 50,
+    "count": 122278,
+    "accuracy": 0.9358183810660953
+  },
+  {
+    "minimum_tokens": 50,
+    "maximum_tokens_exclusive": 100,
+    "count": 153336,
+    "accuracy": 0.9296512234569834
+  },
+  {
+    "minimum_tokens": 100,
+    "maximum_tokens_exclusive": 150,
+    "count": 86977,
+    "accuracy": 0.9222898007519229
+  },
+  {
+    "minimum_tokens": 150,
+    "maximum_tokens_exclusive": 100000,
+    "count": 37409,
+    "accuracy": 0.914619476596541
+  }
+]

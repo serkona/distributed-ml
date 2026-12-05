@@ -1,0 +1,580 @@
+{
+  "stage": "full",
+  "dataset_id": "26435fb57f2e88b27334528508649ddb5ffb46b97319381a26a5e69724fda7ef",
+  "test_rows": 400000,
+  "quality": {
+    "linear": {
+      "accuracy": 0.9363425,
+      "f1": 0.9364690853474452,
+      "macro_f1": 0.9363422472751409,
+      "log_loss": 0.1725941207876955,
+      "roc_auc": 0.9823173424625,
+      "confusion_matrix": [
+        [
+          186870,
+          13130
+        ],
+        [
+          12333,
+          187667
+        ]
+      ]
+    },
+    "mean_mlp": {
+      "accuracy": 0.9204075,
+      "f1": 0.9202194172762287,
+      "macro_f1": 0.9204070576378475,
+      "log_loss": 0.20186931740911393,
+      "roc_auc": 0.9748609171625,
+      "confusion_matrix": [
+        [
+          184553,
+          15447
+        ],
+        [
+          16390,
+          183610
+        ]
+      ]
+    },
+    "text_cnn": {
+      "accuracy": 0.9449675,
+      "f1": 0.944936802267264,
+      "macro_f1": 0.9449674828955497,
+      "log_loss": 0.14915000491271968,
+      "roc_auc": 0.9858612814125001,
+      "confusion_matrix": [
+        [
+          189105,
+          10895
+        ],
+        [
+          11118,
+          188882
+        ]
+      ]
+    }
+  },
+  "pairs": [
+    {
+      "model_a": "linear",
+      "model_b": "mean_mlp",
+      "counts": {
+        "both_correct": 358438,
+        "only_a_correct": 16099,
+        "only_b_correct": 9725,
+        "both_wrong": 15738
+      },
+      "accuracy_b_minus_a_pp": -1.5935,
+      "examples": [
+        {
+          "case": "both_correct",
+          "review_id": 36598,
+          "label": 0,
+          "positive_probabilities": {
+            "linear": 0.08682094514369965,
+            "mean_mlp": 0.10740738362073898,
+            "text_cnn": 0.0077582490630447865
+          }
+        },
+        {
+          "case": "both_correct",
+          "review_id": 310402,
+          "label": 0,
+          "positive_probabilities": {
+            "linear": 0.005100926384329796,
+            "mean_mlp": 0.04052307456731796,
+            "text_cnn": 0.024114113301038742
+          }
+        },
+        {
+          "case": "both_correct",
+          "review_id": 174357,
+          "label": 1,
+          "positive_probabilities": {
+            "linear": 0.9946649074554443,
+            "mean_mlp": 0.9741919636726379,
+            "text_cnn": 0.9976809024810791
+          }
+        },
+        {
+          "case": "both_correct",
+          "review_id": 171997,
+          "label": 1,
+          "positive_probabilities": {
+            "linear": 0.9988856911659241,
+            "mean_mlp": 0.995006799697876,
+            "text_cnn": 0.99882572889328
+          }
+        },
+        {
+          "case": "only_a_correct",
+          "review_id": 277423,
+          "label": 0,
+          "positive_probabilities": {
+            "linear": 0.09260837733745575,
+            "mean_mlp": 0.5386056303977966,
+            "text_cnn": 0.2858983874320984
+          }
+        },
+        {
+          "case": "only_a_correct",
+          "review_id": 34461,
+          "label": 0,
+          "positive_probabilities": {
+            "linear": 0.45727717876434326,
+            "mean_mlp": 0.7121527194976807,
+            "text_cnn": 0.06043196842074394
+          }
+        },
+        {
+          "case": "only_a_correct",
+          "review_id": 38059,
+          "label": 1,
+          "positive_probabilities": {
+            "linear": 0.9981539845466614,
+            "mean_mlp": 0.3809463679790497,
+            "text_cnn": 0.9727228283882141
+          }
+        },
+        {
+          "case": "only_a_correct",
+          "review_id": 209955,
+          "label": 1,
+          "positive_probabilities": {
+            "linear": 0.9924913048744202,
+            "mean_mlp": 0.4931367337703705,
+            "text_cnn": 0.8731024861335754
+          }
+        },
+        {
+          "case": "only_b_correct",
+          "review_id": 293461,
+          "label": 0,
+          "positive_probabilities": {
+            "linear": 0.7206980586051941,
+            "mean_mlp": 0.3199863135814667,
+            "text_cnn": 0.007214957848191261
+          }
+        },
+        {
+          "case": "only_b_correct",
+          "review_id": 303605,
+          "label": 0,
+          "positive_probabilities": {
+            "linear": 0.6293917298316956,
+            "mean_mlp": 0.44970059394836426,
+            "text_cnn": 0.09941734373569489
+          }
+        },
+        {
+          "case": "only_b_correct",
+          "review_id": 202057,
+          "label": 1,
+          "positive_probabilities": {
+            "linear": 0.35871055722236633,
+            "mean_mlp": 0.9844824075698853,
+            "text_cnn": 0.896687388420105
+          }
+        },
+        {
+          "case": "only_b_correct",
+          "review_id": 310303,
+          "label": 1,
+          "positive_probabilities": {
+            "linear": 0.3211282193660736,
+            "mean_mlp": 0.8100972175598145,
+            "text_cnn": 0.9236766695976257
+          }
+        },
+        {
+          "case": "both_wrong",
+          "review_id": 334803,
+          "label": 0,
+          "positive_probabilities": {
+            "linear": 0.8463358283042908,
+            "mean_mlp": 0.881180465221405,
+            "text_cnn": 0.625768780708313
+          }
+        },
+        {
+          "case": "both_wrong",
+          "review_id": 174138,
+          "label": 0,
+          "positive_probabilities": {
+            "linear": 0.9510926604270935,
+            "mean_mlp": 0.9675731658935547,
+            "text_cnn": 0.8086025714874268
+          }
+        },
+        {
+          "case": "both_wrong",
+          "review_id": 144793,
+          "label": 1,
+          "positive_probabilities": {
+            "linear": 0.4472247064113617,
+            "mean_mlp": 0.49159127473831177,
+            "text_cnn": 0.03905000165104866
+          }
+        },
+        {
+          "case": "both_wrong",
+          "review_id": 71038,
+          "label": 1,
+          "positive_probabilities": {
+            "linear": 0.006120121106505394,
+            "mean_mlp": 0.04067423939704895,
+            "text_cnn": 0.00862827617675066
+          }
+        }
+      ]
+    },
+    {
+      "model_a": "linear",
+      "model_b": "text_cnn",
+      "counts": {
+        "both_correct": 366112,
+        "only_a_correct": 8425,
+        "only_b_correct": 11875,
+        "both_wrong": 13588
+      },
+      "accuracy_b_minus_a_pp": 0.8625,
+      "examples": [
+        {
+          "case": "both_correct",
+          "review_id": 258770,
+          "label": 0,
+          "positive_probabilities": {
+            "linear": 0.0018881172873079777,
+            "mean_mlp": 0.0118176294490695,
+            "text_cnn": 0.0022175374906510115
+          }
+        },
+        {
+          "case": "both_correct",
+          "review_id": 313426,
+          "label": 0,
+          "positive_probabilities": {
+            "linear": 0.004738873802125454,
+            "mean_mlp": 0.15209364891052246,
+            "text_cnn": 0.040973976254463196
+          }
+        },
+        {
+          "case": "both_correct",
+          "review_id": 217422,
+          "label": 1,
+          "positive_probabilities": {
+            "linear": 0.9902902245521545,
+            "mean_mlp": 0.9952254295349121,
+            "text_cnn": 0.9994375109672546
+          }
+        },
+        {
+          "case": "both_correct",
+          "review_id": 328801,
+          "label": 1,
+          "positive_probabilities": {
+            "linear": 0.9990084767341614,
+            "mean_mlp": 0.9810853004455566,
+            "text_cnn": 0.8747570514678955
+          }
+        },
+        {
+          "case": "only_a_correct",
+          "review_id": 93131,
+          "label": 0,
+          "positive_probabilities": {
+            "linear": 0.2685408294200897,
+            "mean_mlp": 0.5062088370323181,
+            "text_cnn": 0.8548547029495239
+          }
+        },
+        {
+          "case": "only_a_correct",
+          "review_id": 179134,
+          "label": 0,
+          "positive_probabilities": {
+            "linear": 0.24965566396713257,
+            "mean_mlp": 0.6127543449401855,
+            "text_cnn": 0.5911977887153625
+          }
+        },
+        {
+          "case": "only_a_correct",
+          "review_id": 356538,
+          "label": 1,
+          "positive_probabilities": {
+            "linear": 0.9037520289421082,
+            "mean_mlp": 0.8797777891159058,
+            "text_cnn": 0.28439804911613464
+          }
+        },
+        {
+          "case": "only_a_correct",
+          "review_id": 217646,
+          "label": 1,
+          "positive_probabilities": {
+            "linear": 0.5814146995544434,
+            "mean_mlp": 0.17012803256511688,
+            "text_cnn": 0.40026652812957764
+          }
+        },
+        {
+          "case": "only_b_correct",
+          "review_id": 330505,
+          "label": 0,
+          "positive_probabilities": {
+            "linear": 0.6683375239372253,
+            "mean_mlp": 0.6342532634735107,
+            "text_cnn": 0.18252886831760406
+          }
+        },
+        {
+          "case": "only_b_correct",
+          "review_id": 341691,
+          "label": 0,
+          "positive_probabilities": {
+            "linear": 0.7969605922698975,
+            "mean_mlp": 0.5575944185256958,
+            "text_cnn": 0.007569475099444389
+          }
+        },
+        {
+          "case": "only_b_correct",
+          "review_id": 253033,
+          "label": 1,
+          "positive_probabilities": {
+            "linear": 0.09890442341566086,
+            "mean_mlp": 0.8611063361167908,
+            "text_cnn": 0.5133564472198486
+          }
+        },
+        {
+          "case": "only_b_correct",
+          "review_id": 66228,
+          "label": 1,
+          "positive_probabilities": {
+            "linear": 0.1937132626771927,
+            "mean_mlp": 0.5559836626052856,
+            "text_cnn": 0.7625879049301147
+          }
+        },
+        {
+          "case": "both_wrong",
+          "review_id": 136422,
+          "label": 0,
+          "positive_probabilities": {
+            "linear": 0.5235811471939087,
+            "mean_mlp": 0.4539107382297516,
+            "text_cnn": 0.6320148706436157
+          }
+        },
+        {
+          "case": "both_wrong",
+          "review_id": 276251,
+          "label": 0,
+          "positive_probabilities": {
+            "linear": 0.8775903582572937,
+            "mean_mlp": 0.31387871503829956,
+            "text_cnn": 0.5828714370727539
+          }
+        },
+        {
+          "case": "both_wrong",
+          "review_id": 387128,
+          "label": 1,
+          "positive_probabilities": {
+            "linear": 0.2904900908470154,
+            "mean_mlp": 0.31365966796875,
+            "text_cnn": 0.24971476197242737
+          }
+        },
+        {
+          "case": "both_wrong",
+          "review_id": 169363,
+          "label": 1,
+          "positive_probabilities": {
+            "linear": 0.04825114458799362,
+            "mean_mlp": 0.21084892749786377,
+            "text_cnn": 0.17223134636878967
+          }
+        }
+      ]
+    },
+    {
+      "model_a": "mean_mlp",
+      "model_b": "text_cnn",
+      "counts": {
+        "both_correct": 360011,
+        "only_a_correct": 8152,
+        "only_b_correct": 17976,
+        "both_wrong": 13861
+      },
+      "accuracy_b_minus_a_pp": 2.456,
+      "examples": [
+        {
+          "case": "both_correct",
+          "review_id": 272115,
+          "label": 0,
+          "positive_probabilities": {
+            "linear": 0.01978706382215023,
+            "mean_mlp": 0.004084385000169277,
+            "text_cnn": 0.0023310815449804068
+          }
+        },
+        {
+          "case": "both_correct",
+          "review_id": 312200,
+          "label": 0,
+          "positive_probabilities": {
+            "linear": 0.08247502893209457,
+            "mean_mlp": 0.15588219463825226,
+            "text_cnn": 0.08750741928815842
+          }
+        },
+        {
+          "case": "both_correct",
+          "review_id": 144194,
+          "label": 1,
+          "positive_probabilities": {
+            "linear": 0.9561189413070679,
+            "mean_mlp": 0.9800447821617126,
+            "text_cnn": 0.9988802075386047
+          }
+        },
+        {
+          "case": "both_correct",
+          "review_id": 76477,
+          "label": 1,
+          "positive_probabilities": {
+            "linear": 0.9686522483825684,
+            "mean_mlp": 0.9890676140785217,
+            "text_cnn": 0.9973477125167847
+          }
+        },
+        {
+          "case": "only_a_correct",
+          "review_id": 196789,
+          "label": 0,
+          "positive_probabilities": {
+            "linear": 0.7786468863487244,
+            "mean_mlp": 0.06426253914833069,
+            "text_cnn": 0.8225246667861938
+          }
+        },
+        {
+          "case": "only_a_correct",
+          "review_id": 20745,
+          "label": 0,
+          "positive_probabilities": {
+            "linear": 0.013922971673309803,
+            "mean_mlp": 0.09386593848466873,
+            "text_cnn": 0.5089426636695862
+          }
+        },
+        {
+          "case": "only_a_correct",
+          "review_id": 57170,
+          "label": 1,
+          "positive_probabilities": {
+            "linear": 0.7679711580276489,
+            "mean_mlp": 0.7460387945175171,
+            "text_cnn": 0.353665292263031
+          }
+        },
+        {
+          "case": "only_a_correct",
+          "review_id": 296285,
+          "label": 1,
+          "positive_probabilities": {
+            "linear": 0.9090558886528015,
+            "mean_mlp": 0.8495051264762878,
+            "text_cnn": 0.3103202283382416
+          }
+        },
+        {
+          "case": "only_b_correct",
+          "review_id": 295515,
+          "label": 0,
+          "positive_probabilities": {
+            "linear": 0.06040684133768082,
+            "mean_mlp": 0.6656225323677063,
+            "text_cnn": 0.2873682975769043
+          }
+        },
+        {
+          "case": "only_b_correct",
+          "review_id": 367948,
+          "label": 0,
+          "positive_probabilities": {
+            "linear": 0.026386909186840057,
+            "mean_mlp": 0.7994641065597534,
+            "text_cnn": 0.036239996552467346
+          }
+        },
+        {
+          "case": "only_b_correct",
+          "review_id": 166488,
+          "label": 1,
+          "positive_probabilities": {
+            "linear": 0.2865348756313324,
+            "mean_mlp": 0.1902015507221222,
+            "text_cnn": 0.7351183295249939
+          }
+        },
+        {
+          "case": "only_b_correct",
+          "review_id": 386818,
+          "label": 1,
+          "positive_probabilities": {
+            "linear": 0.9265778660774231,
+            "mean_mlp": 0.40118736028671265,
+            "text_cnn": 0.9903038144111633
+          }
+        },
+        {
+          "case": "both_wrong",
+          "review_id": 143068,
+          "label": 0,
+          "positive_probabilities": {
+            "linear": 0.36631783843040466,
+            "mean_mlp": 0.7808868288993835,
+            "text_cnn": 0.50237637758255
+          }
+        },
+        {
+          "case": "both_wrong",
+          "review_id": 360446,
+          "label": 0,
+          "positive_probabilities": {
+            "linear": 0.02961534634232521,
+            "mean_mlp": 0.5943611860275269,
+            "text_cnn": 0.7011409997940063
+          }
+        },
+        {
+          "case": "both_wrong",
+          "review_id": 312644,
+          "label": 1,
+          "positive_probabilities": {
+            "linear": 0.18769767880439758,
+            "mean_mlp": 0.15744104981422424,
+            "text_cnn": 0.07184170931577682
+          }
+        },
+        {
+          "case": "both_wrong",
+          "review_id": 179823,
+          "label": 1,
+          "positive_probabilities": {
+            "linear": 0.007917423732578754,
+            "mean_mlp": 0.00915640126913786,
+            "text_cnn": 0.024162350222468376
+          }
+        }
+      ]
+    }
+  ],
+  "sampling": "At most two examples per true class and agreement case; seed 42. Case samples are not representative of the full test set."
+}
